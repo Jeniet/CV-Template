@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editable CV</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="cv-container" id="cv">
+      <div class="section dynamic">
+        <h1><input value="Your Name" /></h1>
+        <div class="controls">
+          <button onclick="removeSection(this)">Remove Section</button>
+        </div>
+      </div>
+
+      <div class="section dynamic contact">
+        <p>
+          <span class="label-input" contenteditable="true">Address:</span>
+          <span contenteditable="true">Your Address</span>
+          <button class="bullet-control" onclick="removeContactLine(this)">
+            ✕
+          </button>
+        </p>
+        <p>
+          <span class="label-input" contenteditable="true">Phone:</span>
+          <span contenteditable="true">Your Phone</span>
+          <button class="bullet-control" onclick="removeContactLine(this)">
+            ✕
+          </button>
+        </p>
+        <p>
+          <span class="label-input" contenteditable="true">Email:</span>
+          <span contenteditable="true">your.email@example.com</span>
+          <button class="bullet-control" onclick="removeContactLine(this)">
+            ✕
+          </button>
+        </p>
+        <p>
+          <span class="label-input" contenteditable="true">GitHub:</span>
+          <span contenteditable="true">Your GitHub</span>
+          <button class="bullet-control" onclick="removeContactLine(this)">
+            ✕
+          </button>
+        </p>
+        <p>
+          <span class="label-input" contenteditable="true">LinkedIn:</span>
+          <span contenteditable="true">Your LinkedIn</span>
+          <button class="bullet-control" onclick="removeContactLine(this)">
+            ✕
+          </button>
+        </p>
+        <div class="controls">
+          <button onclick="addContactLine(this)">+ Add Line</button>
+          <button onclick="removeSection(this)">Remove Section</button>
+        </div>
+      </div>
+
+      <div class="section dynamic">
+        <h2><input value="Career Objective" /></h2>
+        <p>
+          <textarea>
+Your career objective goes here. Share your professional goals and aspirations.</textarea
+          >
+        </p>
+        <div class="controls">
+          <button onclick="removeSection(this)">Remove Section</button>
+        </div>
+      </div>
+
+      <div class="section dynamic">
+        <h2><input value="Education" /></h2>
+        <ul>
+          <li>
+            <input value="Your Education Qualification" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+          <li>
+            <input value="Previous Education" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+        </ul>
+        <div class="controls">
+          <button onclick="addBullet(this)">+ Bullet</button>
+          <button onclick="removeSection(this)">Remove Section</button>
+        </div>
+      </div>
+
+      <div class="section dynamic">
+        <h2><input value="Projects" /></h2>
+        <ul>
+          <li>
+            <input value="Project Name – Technologies Used" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+          <li>
+            <input value="Another Project – Technologies" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+          <li>
+            <input value="Project Title – Tech Stack" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+          <li>
+            <input value="Additional Project – Technologies" /><button
+              class="bullet-control"
+              onclick="removeBullet(this)"
+            >
+              ✕
+            </button>
+          </li>
+        </ul>
+        <div class="controls">
+          <button onclick="addBullet(this)">+ Bullet</button>
+          <button onclick="removeSection(this)">Remove Section</button>
+        </div>
+      </div>
+
+      <div class="flex-columns">
+        <div class="section dynamic">
+          <h2><input value="Skills" /></h2>
+          <ul>
+            <li>
+              <input value="Your Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+          </ul>
+          <div class="controls">
+            <button onclick="addBullet(this)">+ Bullet</button>
+            <button onclick="removeSection(this)">Remove Section</button>
+          </div>
+        </div>
+
+        <div class="section dynamic">
+          <h2><input value="Soft Skills" /></h2>
+          <ul>
+            <li>
+              <input value="Your Soft Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Soft Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Soft Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Your Soft Skill" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+          </ul>
+          <div class="controls">
+            <button onclick="addBullet(this)">+ Bullet</button>
+            <button onclick="removeSection(this)">Remove Section</button>
+          </div>
+        </div>
+
+        <div class="section dynamic">
+          <h2><input value="Languages" /></h2>
+          <ul>
+            <li>
+              <input value="Language 1" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Language 2" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+            <li>
+              <input value="Language 3" /><button
+                class="bullet-control"
+                onclick="removeBullet(this)"
+              >
+                ✕
+              </button>
+            </li>
+          </ul>
+          <div class="controls">
+            <button onclick="addBullet(this)">+ Bullet</button>
+            <button onclick="removeSection(this)">Remove Section</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button onclick="addSection()">+ Add New Section</button>
+      </div>
+
+      <div class="download-button">
+        <button onclick="window.print()">Download as PDF</button>
+      </div>
+    </div>
+    <script src="script.js" ></script>
+  </body>
+</html>

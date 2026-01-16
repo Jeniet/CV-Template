@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #e9f0f7;
+        margin: 0;
+        padding: 0;
+      }
+
+      .cv-container {
+        width: 21cm;
+        background: #fff;
+        margin: 20px auto;
+        padding: 2cm;
+        box-sizing: border-box;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        color: #003366;
+        font-size: 28px;
+        margin-bottom: 5px;
+      }
+
+      h2 {
+        color: #005b96;
+        font-size: 20px;
+        border-bottom: 2px solid #cce0f5;
+        padding-bottom: 3px;
+        margin-top: 20px;
+      }
+
+      p,
+      li,
+      span {
+        font-size: 14px;
+        margin: 4px 0;
+        color: #222;
+      }
+
+      .contact p {
+        display: flex;
+        align-items: center;
+        margin: 2px 0;
+      }
+
+      .label-input {
+        font-weight: 600;
+        margin-right: 1ch;
+        white-space: normal;
+      }
+
+      [contenteditable] {
+        outline: none;
+        display: inline-block;
+        min-width: 10px;
+      }
+
+      [contenteditable]:hover {
+        background-color: #f9f9f9;
+      }
+
+      ul {
+        padding-left: 20px;
+        margin: 5px 0;
+      }
+
+      input,
+      textarea {
+        border: none;
+        outline: none;
+        background: transparent;
+        font-family: inherit;
+        font-size: inherit;
+        color: inherit;
+        padding: 0;
+        resize: none;
+      }
+
+      input {
+        width: 100%;
+      }
+
+      textarea {
+        overflow: hidden;
+        min-height: 60px;
+        resize: none;
+        white-space: pre-wrap;
+        word-break: break-word;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .flex-columns {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .flex-columns .section {
+        flex: 1;
+      }
+
+      .controls {
+        margin-top: 4px;
+      }
+
+      .controls button {
+        font-size: 11px;
+        padding: 2px 6px;
+        margin-right: 4px;
+        cursor: pointer;
+      }
+
+      .bullet-control {
+        font-size: 10px;
+        margin-left: 6px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        color: #999;
+      }
+
+      .bullet-control:hover {
+        color: #c00;
+      }
+
+      .download-button {
+        text-align: right;
+        margin-top: 10px;
+      }
+
+      button {
+        background: #005b96;
+        color: #fff;
+        padding: 8px 16px;
+        border: none;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 14px;
+      }
+
+      @media print {
+        body {
+          background: none;
+        }
+        .cv-container {
+          box-shadow: none;
+          width: auto;
+          padding: 1.5cm;
+          margin: 0;
+        }
+        button,
+        .download-button,
+        .controls,
+        .bullet-control {
+          display: none;
+        }
+        input,
+        textarea {
+          pointer-events: none;
+        }
+        .contact p input:not(.label-input) {
+          margin-left: 0px;
+        }
+      }
